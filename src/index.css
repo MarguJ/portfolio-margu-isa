@@ -1,3 +1,1077 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import url("https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Barlow+Condensed:wght@400;500;600;700;800&family=Mulish:wght@400;500;600;700&display=swap");
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: Mulish, Arial, sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+section {
+  scroll-margin-top: 76px;
+}
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.nav nav {
+  min-height: 74px;
+  display: flex;
+  align-items: center;
+  padding: 0 6%;
+  gap: 2rem;
+}
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 3.6rem);
+}
+.navlinks a {
+  position: relative;
+  padding: 28px 0 21px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.navlinks a.active:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 11px;
+  height: 7px;
+  border-radius: 8px;
+  background: currentColor;
+}
+.menu {
+  display: none;
+}
+.isa.nav {
+  background: #efe4cf url("/src/assets/isa/textura-papel.jpg");
+  color: #3b1f0e;
+  border-bottom: 1px solid #3b1f0e;
+}
+.isa.nav nav {
+  justify-content: center;
+}
+.margu.nav {
+  background: #202329;
+  border-bottom: 2px solid #f47732;
+}
+.brand {
+  font: 800 1.75rem/1 "Barlow Condensed";
+  color: #f47732;
+  margin-right: auto;
+}
+.margu .navlinks a.active {
+  background: #f47732;
+  color: #000;
+  padding-inline: 14px;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+}
+.margu .navlinks a.active:after {
+  display: none;
+}
+.margu.nav nav {
+  justify-content: flex-end;
+}
+.margu.nav .brand {
+  margin-right: auto;
+}
+.paper {
+  background: #efe4cf url("/src/assets/isa/textura-papel.jpg") center/cover;
+}
+.marble {
+  background: #efe4cf url("/src/assets/isa/textura-marmol.jpg") center/cover;
+}
+.teal {
+  background: #0b5563 url("/src/assets/isa/textura-teal.jpg") center/cover;
+}
+.isa-site {
+  color: #3b1f0e;
+}
+.isa-site h1,
+.isa-site h2 {
+  font-family: "Abril Fatface", Georgia, serif;
+  font-weight: 400;
+}
+.isa-hero {
+  min-height: 630px;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  align-items: center;
+  padding: 4rem 9% 3rem;
+}
+.isa-hero > div {
+  max-width: 560px;
+}
+.isa-hero h1 {
+  font-size: clamp(4rem, 7vw, 7rem);
+  line-height: 0.88;
+  margin: 0.1em 0;
+}
+.isa-hero h2 {
+  font-size: clamp(1.25rem, 2.2vw, 2rem);
+  margin: 1.4rem 0 0.5rem;
+}
+.isa-hero p {
+  line-height: 1.7;
+  max-width: 440px;
+}
+.eyebrow {
+  font-weight: 700;
+  margin-bottom: 0;
+}
+.isa-hero > img {
+  width: 100%;
+  height: 540px;
+  object-fit: contain;
+  object-position: center;
+}
+.isa-button {
+  display: inline-flex;
+  gap: 1rem;
+  background: #0a4f5c;
+  color: #eadbc4;
+  border-radius: 99px;
+  padding: 0.9rem 1.5rem;
+  margin-top: 1.5rem;
+  font-weight: 700;
+}
+.isa-button span {
+  font-size: 1.4rem;
+  line-height: 0.8;
+}
+.isa-about {
+  height: 495px;
+  display: grid;
+  grid-template-columns: 58% 42%;
+  color: #eadbc4;
+}
+.isa-about .teal {
+  padding: 4rem 12%;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.isa-about h2,
+.isa-projects h2,
+.isa-experience h2,
+.isa-contact h2 {
+  font-size: clamp(2.4rem, 4vw, 4.2rem);
+  margin: 0 0 1.4rem;
+}
+.isa-about img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.isa-projects {
+  padding: 5rem 8% 6rem;
+}
+.isa-carousel {
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
+}
+.isa-card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-radius: 16px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.72);
+  color: #3b1f0e;
+}
+.isa-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.45;
+  object-fit: cover;
+  border-radius: 11px;
+}
+.isa-card span {
+  display: block;
+  padding: 16px 6px 3px;
+  font-size: 0.8rem;
+}
+.carousel-arrow {
+  position: absolute;
+  top: 42%;
+  border: 0;
+  background: none;
+  color: #3b1f0e;
+  font-size: 4rem;
+  line-height: 1;
+  z-index: 2;
+}
+.prev {
+  left: -58px;
+}
+.next {
+  right: -58px;
+}
+.isa-detail {
+  margin: 1.2rem 0 2rem;
+  border-radius: 18px;
+  background: #c6c4c0;
+  padding: 1.7rem;
+  display: grid;
+  grid-template-columns: 42% 1fr;
+  gap: 1.5rem;
+  color: #3b1f0e;
+}
+.isa-detail h3 {
+  grid-column: 1/-1;
+  margin: 0;
+  font-family: "Abril Fatface";
+  font-size: 1.5rem;
+}
+.isa-detail img {
+  width: 100%;
+  border-radius: 10px;
+}
+.isa-detail p {
+  line-height: 1.6;
+  margin-top: 0;
+}
+.isa-experience {
+  display: grid;
+  grid-template-columns: 33% 67%;
+  min-height: 445px;
+  color: #eadbc4;
+}
+.isa-experience > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.isa-experience .teal {
+  position: relative;
+  padding: 4.5rem 16%;
+  overflow: hidden;
+}
+.isa-experience p {
+  max-width: 650px;
+  line-height: 1.7;
+}
+.flowers {
+  position: absolute;
+  width: min(36%, 320px);
+  right: -2%;
+  bottom: -4%;
+}
+.isa-contact {
+  padding: 4.5rem 9%;
+  border-top: 1px solid #92775a;
+}
+.isa-contact > p,
+.margu-contact > p {
+  max-width: 540px;
+}
+.contact-links {
+  display: flex;
+  gap: clamp(1.5rem, 8vw, 8rem);
+  padding-top: 2rem;
+}
+.contact-links a {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 700;
+}
+.contact-links img {
+  width: 27px;
+  height: 27px;
+  object-fit: contain;
+}
+.margu-site {
+  background: #000;
+  color: #fff;
+  font-family: "Barlow Condensed", Arial, sans-serif;
+}
+.margu-site p {
+  font-family: Mulish, Arial, sans-serif;
+}
+.margu-hero {
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 51% 49%;
+  border-bottom: 2px solid #f47732;
+}
+.margu-hero > div {
+  padding: 9rem 12% 5rem;
+}
+.margu-kicker {
+  color: #f47732;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+.margu-hero h1 {
+  font-size: clamp(3.6rem, 7vw, 6.6rem);
+  line-height: 0.83;
+  text-transform: uppercase;
+  margin: 0.25em 0;
+}
+.margu-hero > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.margu-hero .muted {
+  color: #cfd0d2;
+  max-width: 500px;
+  line-height: 1.55;
+}
+.tools-title {
+  font-weight: 700;
+  margin: 2rem 0 0.7rem;
+}
+.tools {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+.tools img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  filter: grayscale(1) brightness(2);
+}
+.margu-button {
+  display: inline-flex;
+  margin-top: 2rem;
+  gap: 1rem;
+  background: #f47732;
+  color: #080808;
+  padding: 0.85rem 1.1rem;
+  font: 700 1.1rem "Barlow Condensed";
+  text-transform: uppercase;
+  clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
+}
+.margu-info {
+  display: grid;
+  grid-template-columns: 51% 49%;
+  background: #202329;
+  border-bottom: 2px solid #f47732;
+  min-height: 430px;
+}
+.margu-info > div {
+  padding: 4.5rem 12%;
+}
+.margu-info > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.margu-info p {
+  line-height: 1.7;
+}
+.margu-title {
+  font-size: clamp(2.6rem, 4vw, 4.3rem);
+  line-height: 0.9;
+  text-transform: uppercase;
+  margin: 0 0 2rem;
+  font-weight: 800;
+}
+.margu-title i {
+  display: inline-block;
+  width: 8px;
+  height: 38px;
+  margin-right: 7px;
+  background: #e30613;
+  transform: skew(-25deg);
+  vertical-align: -5px;
+}
+.margu-projects,
+.margu-contact {
+  background: #202329;
+  padding: 5rem 9%;
+  border-bottom: 2px solid #f47732;
+}
+.margu-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.7rem;
+}
+.margu-card {
+  border: 1px solid #f47732;
+  background: #000;
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+}
+.margu-card > img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #222;
+}
+.margu-card h3 {
+  font-size: 1.5rem;
+  letter-spacing: 0.03em;
+  margin: 1rem 0;
+}
+.margu-card button {
+  border: 0;
+  background: #e30613;
+  color: #fff;
+  margin-top: auto;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 800;
+}
+.margu-card button span {
+  float: right;
+}
+.margu-detail {
+  margin-top: 2rem;
+  border: 1px solid #f47732;
+  background: #000;
+  padding: 1.3rem;
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 2rem;
+}
+.margu-detail > img {
+  width: 100%;
+  min-height: 280px;
+  object-fit: contain;
+  background: #161616;
+}
+.margu-detail h3 {
+  color: #e30613;
+  font-size: 2rem;
+  margin: 0;
+}
+.margu-detail h4 {
+  margin-bottom: 0.2rem;
+  color: #f47732;
+}
+.margu-contact {
+  min-height: 310px;
+}
+.margu-contact .margu-title {
+  margin-bottom: 1rem;
+}
+.portfolio-switch {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 30;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #111;
+  color: #fff;
+  font: 700 0.8rem/1 Arial;
+  box-shadow: 0 4px 15px #0008;
+}
+.isa-site .portfolio-switch {
+  background: #0b5563;
+  color: #eadbc4;
+}
+@media (max-width: 720px) {
+  .nav nav {
+    min-height: 58px;
+    padding: 0 6%;
+  }
+  .menu {
+    display: block;
+    margin-left: auto;
+    background: none;
+    border: 0;
+    font-size: 1.4rem;
+  }
+  .navlinks {
+    display: none;
+  }
+  .navlinks.open {
+    display: flex;
+    position: absolute;
+    top: 58px;
+    left: 0;
+    right: 0;
+    padding: 0 6% 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    background: inherit;
+  }
+  .navlinks a {
+    padding: 11px 0;
+  }
+  .navlinks a.active:after {
+    bottom: 4px;
+  }
+  .isa-hero,
+  .margu-hero,
+  .margu-info {
+    grid-template-columns: 1fr;
+  }
+  .isa-hero {
+    padding: 3rem 8% 0;
+  }
+  .isa-hero > img {
+    height: 360px;
+  }
+  .isa-about {
+    height: auto;
+    grid-template-columns: 1fr;
+  }
+  .isa-about .teal {
+    padding: 3.5rem 8%;
+  }
+  .isa-about img {
+    height: 330px;
+  }
+  .project-grid,
+  .margu-card-grid {
+    grid-template-columns: 1fr;
+  }
+  .project-grid article:not(:first-child) {
+    display: none;
+  }
+  .carousel-arrow {
+    top: 37%;
+    font-size: 3.5rem;
+  }
+  .prev {
+    left: -28px;
+  }
+  .next {
+    right: -28px;
+  }
+  .isa-detail,
+  .margu-detail {
+    grid-template-columns: 1fr;
+  }
+  .isa-experience {
+    grid-template-columns: 1fr;
+  }
+  .isa-experience > img {
+    height: 280px;
+  }
+  .isa-experience .teal {
+    padding: 3.5rem 8%;
+    min-height: 350px;
+  }
+  .contact-links {
+    flex-direction: column;
+    gap: 1.3rem;
+  }
+  .margu-hero > div,
+  .margu-info > div {
+    padding: 4rem 8%;
+  }
+  .margu-hero > img {
+    height: 310px;
+  }
+  .margu-info > img {
+    height: 270px;
+  }
+  .margu-projects,
+  .margu-contact {
+    padding: 4rem 8%;
+  }
+  .margu-card > img {
+    height: 220px;
+  }
+  .margu-detail > img {
+    min-height: 220px;
+  }
+  .flowers {
+    width: 47%;
+  }
+}
+
+@font-face {
+  font-family: AbrilLocal;
+  src: url("/src/assets/fonts/Abril_Fatface/AbrilFatface-Regular.ttf");
+}
+@font-face {
+  font-family: AlataLocal;
+  src: url("/src/assets/fonts/Alata/Alata-Regular.ttf");
+}
+@font-face {
+  font-family: OrbitronLocal;
+  src: url("/src/assets/fonts/Orbitron/Orbitron-VariableFont_wght.ttf");
+}
+@font-face {
+  font-family: OxaniumLocal;
+  src: url("/src/assets/fonts/Oxanium/Oxanium-VariableFont_wght.ttf");
+}
+.isa-site {
+  font-family: AlataLocal, Arial, sans-serif;
+}
+.isa-site h1,
+.isa-site h2 {
+  font-family: AbrilLocal, Georgia, serif;
+}
+.isa.nav .navlinks {
+  width: 100%;
+  justify-content: flex-start;
+  gap: clamp(2rem, 6vw, 5.6rem);
+}
+.isa.nav nav {
+  padding-inline: 7%;
+  justify-content: flex-start;
+}
+.isa.nav .navlinks a {
+  font-size: 1.2rem;
+}
+.isa-hero h1 {
+  font-size: clamp(4.1rem, 6vw, 6rem);
+}
+.isa-hero h2 {
+  font-family: AlataLocal;
+  font-size: clamp(1.45rem, 2vw, 2rem);
+}
+.isa-hero p {
+  font-size: 1.1rem;
+}
+.isa-about .teal {
+  font-size: clamp(1.05rem, 1.5vw, 1.32rem);
+  padding: 4.4rem 8%;
+}
+.isa-projects {
+  padding-top: 5.5rem;
+}
+.isa-projects > h2 {
+  margin-left: 1%;
+  font-size: clamp(3rem, 4vw, 4.5rem);
+}
+.isa-contact > p {
+  white-space: nowrap;
+  font-size: 1.05rem;
+}
+.isa-detail-focus {
+  max-width: 900px;
+  margin: 0 auto;
+  animation: project-focus 0.35s ease-out;
+}
+.detail-close {
+  position: absolute;
+  right: 16px;
+  top: 10px;
+  border: 0;
+  background: transparent;
+  color: #3b1f0e;
+  font-size: 2rem;
+}
+.isa-detail-focus {
+  position: relative;
+  grid-template-columns: 38% 1fr;
+  padding-top: 2.6rem;
+}
+.isa-detail-focus h3 {
+  position: absolute;
+  left: 1.7rem;
+  top: 0.75rem;
+}
+.isa-site .contact-links img {
+  filter: brightness(0) saturate(100%);
+}
+.margu-site {
+  font-family: OxaniumLocal, Arial, sans-serif;
+}
+.margu-site p {
+  font-family: OxaniumLocal, Arial, sans-serif;
+}
+.margu.nav nav {
+  min-height: 136px;
+  padding-inline: 2%;
+  gap: 3rem;
+}
+.margu.nav .brand {
+  font:
+    700 4.6rem/1 OrbitronLocal,
+    sans-serif;
+  letter-spacing: -0.14em;
+  color: #f47732;
+  transform: scaleX(1.18);
+  margin-right: 2rem;
+}
+.margu.nav .navlinks {
+  gap: clamp(1.6rem, 4vw, 4.5rem);
+}
+.margu.nav .navlinks a {
+  font:
+    500 clamp(1.15rem, 2vw, 2rem)/1 OxaniumLocal,
+    sans-serif;
+  padding: 18px 0;
+}
+.margu .navlinks a.active {
+  padding: 16px 70px;
+  background: #f47732;
+  clip-path: polygon(20% 0, 100% 0, 80% 100%, 0 100%);
+}
+.margu-hero {
+  min-height: 640px;
+  grid-template-columns: 55% 45%;
+}
+.margu-hero > div {
+  padding: 5rem 7% 4rem;
+}
+.margu-hero h1 {
+  font-family: OrbitronLocal, sans-serif;
+  font-weight: 500;
+  font-size: clamp(2.8rem, 4.6vw, 5.2rem);
+  line-height: 1.1;
+  color: #e30613;
+  text-transform: none;
+}
+.margu-hero p {
+  font-size: clamp(1rem, 1.5vw, 1.28rem);
+  font-weight: 500;
+}
+.margu-hero > img {
+  object-position: center;
+}
+.tools img {
+  width: 74px;
+  height: 74px;
+  filter: none;
+}
+.margu-button {
+  background: transparent;
+  color: #fff;
+  border: 3px solid #f47732;
+  border-radius: 18px;
+  clip-path: none;
+  font:
+    600 1.1rem OxaniumLocal,
+    sans-serif;
+  text-transform: none;
+  min-width: 270px;
+  justify-content: center;
+}
+.margu-info {
+  min-height: 520px;
+  grid-template-columns: 44% 56%;
+}
+.margu-info > div {
+  padding: 4.5rem 12%;
+}
+.margu-title {
+  font-family: OxaniumLocal, sans-serif;
+  font-weight: 500;
+  text-transform: none;
+}
+.margu-title i {
+  height: 39px;
+  width: 17px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+.margu-info p {
+  font-size: clamp(1rem, 1.5vw, 1.45rem);
+  font-weight: 500;
+}
+.margu-projects,
+.margu-contact {
+  padding: 4.5rem 7%;
+  border-top: 0;
+}
+.margu-card {
+  border-radius: 18px;
+  border-color: #f47732;
+  padding: 1.75rem;
+  background: #000;
+}
+.margu-card > img {
+  border-radius: 14px;
+  height: 245px;
+}
+.margu-card h3 {
+  font:
+    600 1rem OxaniumLocal,
+    sans-serif;
+}
+.margu-card button {
+  border-radius: 40px;
+  background: #e30613;
+  font:
+    600 1.1rem OxaniumLocal,
+    sans-serif;
+  padding: 1rem 1.35rem;
+}
+.margu-detail {
+  max-width: 1120px;
+  margin-inline: auto;
+  border-radius: 8px;
+  border-color: #f47732;
+  grid-template-columns: 38% 1fr;
+  padding: 1.3rem;
+  animation: project-focus 0.35s ease-out;
+}
+.margu-detail > img {
+  border-radius: 8px;
+  min-height: 250px;
+}
+.margu-detail h3 {
+  font-family: OxaniumLocal, sans-serif;
+  font-weight: 500;
+  text-decoration: underline;
+}
+.margu-detail h4 {
+  font-family: OxaniumLocal, sans-serif;
+}
+.return-projects {
+  display: block;
+  margin: 1.25rem auto 0;
+  border: 2px solid #f47732;
+  border-radius: 20px;
+  background: transparent;
+  color: #fff;
+  padding: 0.55rem 1rem;
+  font-family: OxaniumLocal;
+}
+.margu-contact > p {
+  font-size: 1.15rem;
+  white-space: nowrap;
+}
+.margu-site .contact-links img {
+  filter: brightness(0) invert(1);
+}
+@keyframes project-focus {
+  from {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media (max-width: 720px) {
+  .isa.nav .navlinks {
+    width: auto;
+    gap: 0;
+  }
+  .isa.nav .navlinks a {
+    font-size: 1rem;
+  }
+  .isa-contact > p,
+  .margu-contact > p {
+    white-space: normal;
+  }
+  .isa-detail-focus {
+    grid-template-columns: 1fr;
+  }
+  .isa-detail-focus h3 {
+    position: static;
+  }
+  .margu.nav nav {
+    min-height: 74px;
+  }
+  .margu.nav .brand {
+    font-size: 2.2rem;
+  }
+  .margu.nav .navlinks a {
+    font-size: 1rem;
+  }
+  .margu .navlinks a.active {
+    padding: 10px 18px;
+  }
+  .margu-hero h1 {
+    font-size: 2.55rem;
+  }
+  .tools img {
+    width: 58px;
+    height: 58px;
+  }
+  .margu-info {
+    grid-template-columns: 1fr;
+  }
+  .margu-title {
+    font-size: 2.3rem;
+  }
+  .margu-detail {
+    grid-template-columns: 1fr;
+  }
+  .margu-detail > img {
+    min-height: 210px;
+  }
+}
+
+/* Correcciones de proporción y contención respecto de las referencias */
+.isa-hero h1 {
+  white-space: nowrap;
+  font-size: clamp(3.9rem, 5.55vw, 6.3rem);
+}
+.isa-about {
+  height: 600px;
+  overflow: hidden;
+}
+.isa-about .teal {
+  padding: 4.5rem 8%;
+  font-size: clamp(1.2rem, 1.55vw, 1.48rem);
+  line-height: 1.5;
+}
+.isa-about h2 {
+  font-size: clamp(3.5rem, 4.8vw, 5rem);
+}
+.isa-projects {
+  overflow: hidden;
+  padding: 5.6rem 5.5% 6rem;
+}
+.isa-projects > h2 {
+  margin: 0 0 3rem;
+  line-height: 1;
+}
+.isa-carousel {
+  max-width: 1120px;
+  padding-inline: 2.8rem;
+}
+.carousel-arrow {
+  top: 38%;
+}
+.prev {
+  left: 0;
+}
+.next {
+  right: 0;
+}
+.project-grid {
+  gap: 2.8rem;
+}
+.isa-card {
+  min-width: 0;
+}
+.isa-card span {
+  font-size: clamp(0.95rem, 1.2vw, 1.18rem);
+}
+.isa-experience p {
+  font-size: clamp(1.2rem, 1.55vw, 1.48rem);
+  line-height: 1.55;
+}
+
+.margu.nav nav {
+  justify-content: flex-start;
+  gap: 2.4rem;
+  padding-inline: 2.2%;
+}
+.margu.nav .brand {
+  width: 238px;
+  margin: 0;
+  transform: none;
+  display: flex;
+  align-items: center;
+}
+.margu.nav .brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.margu.nav .navlinks {
+  justify-content: flex-start;
+}
+.margu.nav .navlinks a {
+  transition:
+    color 0.22s ease,
+    background-color 0.22s ease,
+    clip-path 0.22s ease,
+    padding 0.22s ease;
+}
+.margu-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55em;
+}
+.margu-title i {
+  display: none;
+}
+.margu-title img {
+  height: 1em;
+  width: auto;
+  display: block;
+  flex: none;
+}
+.margu-info p,
+.margu-hero p,
+.margu-contact p {
+  font-size: clamp(1.1rem, 1.48vw, 1.42rem);
+  line-height: 1.52;
+}
+.margu-contact .contact-links {
+  align-items: center;
+}
+.margu-contact .contact-links a {
+  min-width: 190px;
+  justify-content: flex-start;
+}
+.margu-contact .contact-links img {
+  flex: none;
+}
+.isa-contact > p {
+  font-size: clamp(1.2rem, 1.48vw, 1.45rem);
+}
+.isa-about .teal p {
+  font-size: clamp(1.3rem, 1.72vw, 1.6rem);
+  line-height: 1.48;
+}
+.margu-hero p,
+.margu-info p {
+  font-size: clamp(1.28rem, 1.78vw, 1.72rem);
+  line-height: 1.48;
+}
+.margu-hero .tools-title {
+  font-size: clamp(1.32rem, 1.84vw, 1.78rem);
+}
+.isa-experience p {
+  font-size: clamp(1.3rem, 1.72vw, 1.65rem);
+}
+@media (max-width: 720px) {
+  .isa-hero h1 {
+    white-space: normal;
+  }
+  .isa-about {
+    height: auto;
+  }
+  .isa-about .teal {
+    font-size: 1.1rem;
+  }
+  .isa-projects {
+    padding-inline: 7%;
+  }
+  .isa-carousel {
+    padding-inline: 0;
+  }
+  .carousel-arrow {
+    top: 40%;
+  }
+  .margu.nav nav {
+    justify-content: space-between;
+  }
+  .margu.nav .brand {
+    width: 120px;
+  }
+  .margu-title img {
+    height: 0.9em;
+  }
+  .margu-contact .contact-links {
+    align-items: flex-start;
+  }
+}
