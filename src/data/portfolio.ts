@@ -4,15 +4,16 @@ export const sharedAsset = "/src/assets/shared/";
 
 export const contacts = {
   isa: {
-    whatsapp: "PEGAR_LINK_DE_WHATSAPP",
-    instagram: "PEGAR_LINK_DE_INSTAGRAM",
-    linkedin: "PEGAR_LINK_DE_LINKEDIN",
+    whatsapp: "+54 9 11 2534-8390",
+    instagram: "https://www.instagram.com/isapesoba?knvt=MXRta3JqMG1mcGxncg==",
+    linkedin: "https://www.linkedin.com/in/isa-pesoba-1114b1383",
   },
   margu: {
-    whatsapp: "PEGAR_LINK_DE_WHATSAPP",
-    email: "PEGAR_CORREO",
-    linkedin: "PEGAR_LINK_DE_LINKEDIN",
-    instagram: "PEGAR_LINK_DE_INSTAGRAM",
+    whatsapp: "+54 9 11 4087-0760",
+    email: "margulesjoa@gmail.com",
+    linkedin:
+      "https://www.linkedin.com/in/joaqu%C3%ADn-gael-margules-75701a361/",
+    instagram: "https://www.instagram.com/margujoa/",
   },
 };
 
