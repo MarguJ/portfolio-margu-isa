@@ -59,7 +59,7 @@ section {
   display: none;
 }
 .isa.nav {
-  background: #efe4cf url("/src/assets/isa/textura-papel.jpg");
+  background: #efe4cf url("/isa/textura-papel.jpg");
   color: #3b1f0e;
   border-bottom: 1px solid #3b1f0e;
 }
@@ -91,13 +91,13 @@ section {
   margin-right: auto;
 }
 .paper {
-  background: #efe4cf url("/src/assets/isa/textura-papel.jpg") center/cover;
+  background: #efe4cf url("/isa/textura-papel.jpg") center/cover;
 }
 .marble {
-  background: #efe4cf url("/src/assets/isa/textura-marmol.jpg") center/cover;
+  background: #efe4cf url("/isa/textura-marmol.jpg") center/cover;
 }
 .teal {
-  background: #0b5563 url("/src/assets/isa/textura-teal.jpg") center/cover;
+  background: #0b5563 url("/isa/textura-teal.jpg") center/cover;
 }
 .isa-site {
   color: #3b1f0e;
@@ -608,19 +608,19 @@ section {
 
 @font-face {
   font-family: AbrilLocal;
-  src: url("/src/assets/fonts/Abril_Fatface/AbrilFatface-Regular.ttf");
+  src: url("/fonts/Abril_Fatface/AbrilFatface-Regular.ttf");
 }
 @font-face {
   font-family: AlataLocal;
-  src: url("/src/assets/fonts/Alata/Alata-Regular.ttf");
+  src: url("/fonts/Alata/Alata-Regular.ttf");
 }
 @font-face {
   font-family: OrbitronLocal;
-  src: url("/src/assets/fonts/Orbitron/Orbitron-VariableFont_wght.ttf");
+  src: url("/fonts/Orbitron/Orbitron-VariableFont_wght.ttf");
 }
 @font-face {
   font-family: OxaniumLocal;
-  src: url("/src/assets/fonts/Oxanium/Oxanium-VariableFont_wght.ttf");
+  src: url("/fonts/Oxanium/Oxanium-VariableFont_wght.ttf");
 }
 .isa-site {
   font-family: AlataLocal, Arial, sans-serif;

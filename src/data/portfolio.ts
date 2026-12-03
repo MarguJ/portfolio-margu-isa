@@ -1,6 +1,6 @@
-export const isaAsset = "/src/assets/isa/";
-export const marguAsset = "/src/assets/margu/";
-export const sharedAsset = "/src/assets/shared/";
+export const isaAsset = "/isa/";
+export const marguAsset = "/margu/";
+export const sharedAsset = "/shared/";
 
 export const contacts = {
   isa: {
