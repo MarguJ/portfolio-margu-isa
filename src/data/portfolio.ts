@@ -32,7 +32,7 @@ export const isaProjects = [
     image: "proyecto-space-cooks.png",
     tags: "Game Design · UX/UI · Modelado 3D",
     text: [
-      "Space Cookies es un videojuego de cocina en el que trabajé tanto en modelado 3d como en el diseño de su interfaz UX/UI. Fue una oportunidad para explorar cómo los elementos visuales, las interacciones y la organización de la información construyen la experiencia de juego.",
+      "Space Cooks es un videojuego de cocina en el que trabajé tanto en modelado 3d como en el diseño de su interfaz UX/UI. Fue una oportunidad para explorar cómo los elementos visuales, las interacciones y la organización de la información construyen la experiencia de juego.",
       "Cada interacción es una oportunidad para crear una experiencia.",
     ],
   },
@@ -57,9 +57,36 @@ export const isaProjects = [
 ] as const;
 
 export const marguProjects = [
-  { name: "Fischer Stock Management", image: "FSMLOGO.png" },
-  { name: "Kentuki", image: "Kentuki.png" },
-  { name: "Pac-Car", image: "Pac-Car.png" },
+  {
+    name: "Fischer Stock Management",
+    image: "FSMLOGO.png",
+    description:
+      "Fischer Stock Management se encarga de reducir el tiempo, el papel y las confusiones en el proceso de relevamiento de los repositores para que todo el stock este ordenado y al dia.",
+    contribution:
+      "Yo me encargué de liderar este proyecto, contactarme con nuestro cliente Juan Gandolfo, el jefe regional de ventas de Fischer LATAM y de tanto el backñ-end como la conexión al front-end.",
+    futureProjection:
+      "Esperamos que este proyecto crezca incluso mas para poder empezar a venderlo internacionalmente ademas de agregarle funciones interesantes manteniendo la estructura simple del proyecto original.",
+  },
+  {
+    name: "Kentuki",
+    image: "Kentuki.png",
+    description:
+      "Es una recreación de el protagonista del libro de Samanta Schweblin, un robot con rueditas vestido de animal, con camara y micrófono, capaz de conectarse con otra gente en otro lado del mundo.",
+    contribution:
+      "Mi contribución en el kentuki fue armar la parte mecanica, tanto los circuitos como el armazón para luego conectarlo con la programación y hacer que cobre vida.",
+    futureProjection:
+      "Nos gustaria poder usar una bateria y hacerlo inalambrico, agregar sonidos, mejorar el esqueleto y encontrar un buen peluche para poner encima y asi poder mejorarlo.",
+  },
+  {
+    name: "Pac-Car",
+    image: "Pac-Car.png",
+    description:
+      "Es un juego hecho en UNITY, simple, sos un auto tenes que agarrar monedas y esquivar a la policia, las fisicas estan basadas en un auto para derrapar ¡asi que cuidado!.",
+    contribution:
+      "Yo hice todo el proyecto completamente solo, usando C# y elementos de escena de unity, importando los modelos de otras paginas.",
+    futureProjection:
+      "Me gustaria rehacer las fisicas, extender el mapa, mejorar las visuales y agregar funciones como un catalogo para luego subirlo o a la playstore o a steam.",
+  },
 ] as const;
 
 export const navigation = {

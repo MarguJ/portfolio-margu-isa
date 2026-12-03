@@ -26,6 +26,7 @@ function InfoSection({
     </section>
   );
 }
+
 function ProjectDetail({
   project,
 }: {
@@ -33,18 +34,22 @@ function ProjectDetail({
 }) {
   return (
     <article className="margu-detail">
-      <img src={`${marguAsset}${project.image}`} alt="" />
+      <img src={`${marguAsset}${project.image}`} alt={project.name} />
+
       <div>
         <h3>Sobre este proyecto</h3>
-        <p>— ESCRIBÍ ACÁ LA DESCRIPCIÓN DEL PROYECTO —</p>
+        <p>{project.description}</p>
+
         <h4>Mi aporte</h4>
-        <p>— ESCRIBÍ ACÁ TU APORTE —</p>
+        <p>{project.contribution}</p>
+
         <h4>Proyección futura</h4>
-        <p>— ESCRIBÍ ACÁ LA PROYECCIÓN FUTURA —</p>
+        <p>{project.futureProjection}</p>
       </div>
     </article>
   );
 }
+
 export function MarguHero() {
   return (
     <section id="inicio" className="margu-hero">
